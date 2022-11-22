@@ -39,7 +39,7 @@
 * As registered user, I would like to have the ability to edit a post that belong to me in both newsfeed as well as in user profile.
 
 #### Delete
-* * As registered user, I would like to have the ability to delete any post in both newsfeed as well as in user profile.
+* As registered user, I would like to have the ability to delete any post in both newsfeed as well as in user profile.
 
 
 ## Comments
