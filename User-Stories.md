@@ -2,7 +2,7 @@
 
 ## Users
 
-## Sign up
+### Sign up
 
 *  As an unregistered and unauthorized user, I want to be able sign up via signup form. 
    * Once on Signup model:
@@ -10,7 +10,7 @@
        2. I would like to be redirect to my newsfeed once I signup.
 
 
-## Log in
+### Log in
 
 * As an registered user, I want to be able to log in via Login form.
    * Once on Log in model:
@@ -20,7 +20,7 @@
           1. I would like to be redirect to my newsfeed 
 
 
-## Demo user
+### Demo user
 
 * As an unregistered and unauthorized user , I would like to have an option to login as Demo user 
    *  I should be able to find clear button on Log in form to log in as registered and authorized user that was implemented as seed data.
@@ -29,31 +29,31 @@
 
 ## Posts
 
-### Create
+#### Create
 * As registered user, I would like to have the ability to create new post in both newsfeed as well as in userprofile.
 
-### Read
+#### Read
 * As registered user, I would like to have the ability to read/see all the posts that I created in both newsfeed as well as in userprofile.
 
-###  Update
+####  Update
 * As registered user, I would like to have the ability to edit a post that belong to me in both newsfeed as well as in userprofile.
 
-### Delete
+#### Delete
 * * As registered user, I would like to have the ability to delete any post in both newsfeed as well as in userprofile.
 
 
 ## Comments
 
-### Create
+#### Create
 * As registered user, I would like to have the ability to create new comments on any post in my newsfeed.
 
-### Read
+#### Read
 *  As registered user, I would like to have the ability to see all comments on posts in my newsfeed.
 
-### Update
+#### Update
 * As registered user, I would like to have the ability to edit on my own comments in my newsfeed .
 
-### Delete
+#### Delete
 * As registered user, I would like to have the ability to delete my comment that I created in my newsfeed.
 
 
