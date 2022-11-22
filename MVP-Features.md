@@ -24,7 +24,7 @@ Homielist is Facebook clone and target to reproduce the Profile, Newsfeed , Post
 6. Search( Fourth feature)
 *  User will be able to find other User in Search Bar.
 
-7. Aws upload on user profile pic( Bonus )
+7. Aws upload on user profile pic( Bonus feature )
 *  User will be allow to upload picture from local computer instead of Links
 
 
