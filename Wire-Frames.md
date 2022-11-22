@@ -5,4 +5,6 @@
 
 ![image](https://user-images.githubusercontent.com/103973779/203415894-8e1d2053-b695-4ec9-9517-f8cef98dadf8.png)
 
+#Newsfeed/Home Page
 
+![newsfeedpage](https://user-images.githubusercontent.com/103973779/203420652-4dce46fa-6e95-4e7f-a01d-bfb566e9201f.png)
