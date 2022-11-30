@@ -30,16 +30,16 @@
 ## Posts
 
 #### Create
-* As registered user, I would like to have the ability to create new post in both newsfeed as well as in user profile.
+* As registered user, I would like to have the ability to create new post in newsfeed .
 
 #### Read
-* As registered user, I would like to have the ability to read/see all the posts that I created in both newsfeed as well as in user profile.
+* As registered user, I would like to have the ability to read/see all the posts that I created in newsfeed .
 
 ####  Update
-* As registered user, I would like to have the ability to edit a post that belong to me in both newsfeed as well as in user profile.
+* As registered user, I would like to have the ability to edit a post that belong to me in newsfeed .
 
 #### Delete
-* As registered user, I would like to have the ability to delete any post in both newsfeed as well as in user profile.
+* As registered user, I would like to have the ability to delete any post in newsfeed .
 
 
 ## Comments
