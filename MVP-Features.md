@@ -4,7 +4,7 @@ Homielist is Facebook clone and target to reproduce the Profile, Newsfeed , Post
 *  User will be able to signup, login ,logout as well as ability to use Demo user functionality 
 *  User will be required to login or signup before move on to the site
 
-2. User Profile (Bonus Feature)
+2. User Profile (Bonus Feature, will be implement in the future)
 *  User will be able view all the information .
 *  User will be able to edit bio, posts ,likes and profile_img.
 
