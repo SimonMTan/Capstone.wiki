@@ -17,14 +17,14 @@ Homielist is Facebook clone and target to reproduce the Profile, Newsfeed , Post
 *  User will be able to CRUD comments on Any Posts.
 *  User will be also able to view all the comments in the post.
 
-5. Likes( on Posts, Third feature)
+5. Likes(on Posts, Third feature, will be implement in the future )
 *  User will be able to Likes Any Posts.
 *  User will be able to Unlike if user previous likes the post.
 
-6. Search( Fourth feature)
+6. Search(Fourth feature, will be implement in the future)
 *  User will be able to find other User in Search Bar.
 
-7. Aws upload on user profile pic( Bonus feature )
+7. Aws upload on user profile pic( Bonus feature, will be implement in the future )
 *  User will be allow to upload picture from local computer instead of Links
 
 
