@@ -9,7 +9,7 @@ Homielist is Facebook clone and target to reproduce the Profile, Newsfeed , Post
 *  User will be able to edit bio, posts ,likes and profile_img.
 
 3. Posts(first feature, core)
-*  User will be able to make the Posts from either User profile or Feeds/Home.
+*  User will be able to make the Posts from Feeds/Home.
 *  User will be Edit/Delete post that belong to them from Home Page.
 
 
